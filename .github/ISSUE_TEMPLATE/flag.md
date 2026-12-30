@@ -9,4 +9,4 @@ assignees: ludeeus
 <!-- Learn how to submit an issue here https://hacs.xyz/docs/issues -->
 ## Describe why you are flagging this
 
-_This template should **only** be used if a repository **needs** to be removed/blacklisted from HACS_
+_Use this template only to request removal of a repository from the Home Assistant Marketplace catalog._
